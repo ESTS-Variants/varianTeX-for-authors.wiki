@@ -1,3 +1,5 @@
+## Author and title
+
 ```
 %%%%%%%%%%%%%%
 %% METADATA %%
@@ -22,10 +24,11 @@ Lastname et al.
 % short version of title for running header
 Short Title
 }
+```
 
-\begin{paper}
-\renewcommand*{\pagemark}{}
+## Abstract
 
+```
 \begin{abstract}
 % write your abstract here
 Sample Abstract.
