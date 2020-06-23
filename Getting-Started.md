@@ -1,4 +1,4 @@
-In this tutorial, we will be using [Overleaf](https://overleaf.com) to write or edit LaTeX documents. If you already know LaTeX and prefer to use your own (open source) software to compose your submission, you also just [download the source of our Variants For Authors template from GitHub](https://github.com/WoutDLN/Variants-For-Authors).
+In this tutorial, we will be using [Overleaf](https://overleaf.com) to write or edit LaTeX documents. If you already know LaTeX and prefer to use your own (open source) software to compose your submission, you also just [download the source of our Variants For Authors template from GitHub](https://github.com/WoutDLN/Variants-For-Authors). If you want a short introduction to LaTeX and Overleaf first, please read our [FAQ](https://github.com/WoutDLN/variantx-for-authors/wiki/FAQ). 
 
 ## Create an Overleaf Account
 
