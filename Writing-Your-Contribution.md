@@ -1,3 +1,4 @@
+```
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% YOUR ESSAY/REVIEW STARTS HERE %%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -10,3 +11,4 @@ Your Essay \citep{key}.
 \bibliography{references/my-bibliography}  
 
 \end{paper}
+```
