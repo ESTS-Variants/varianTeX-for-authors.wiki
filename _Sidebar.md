@@ -1,0 +1,7 @@
+1. [Home](https://github.com/WoutDLN/variantx-for-authors/wiki)
+2. [Getting Started](https://github.com/WoutDLN/variantx-for-authors/wiki/Getting-Started)
+3. [The main.tex File](https://github.com/WoutDLN/variantx-for-authors/wiki/The-main.tex-File)
+4. [my-essay Metadata](https://github.com/WoutDLN/variantx-for-authors/wiki/My-Essay-Metadata)
+5. [my-review Metadata](https://github.com/WoutDLN/variantx-for-authors/wiki/My-Review-Metadata)
+6. [Writing Your Contribution](https://github.com/WoutDLN/variantx-for-authors/wiki/Writing-Your-Contribution)
+7. [FAQ](https://github.com/WoutDLN/variantx-for-authors/wiki/FAQ)
