@@ -39,7 +39,9 @@ It is possible to change the filename of your contribution into something other 
 
 ### Note: comments in LaTeX (with the `%` symbol)
 
-In LaTeX (as in most coding languages) it is possible to write comments in the code -- strings of code that will be ignored by the processor. This is generally used to improve the readability of your code, to provide better documentation, or to anticipate future needs. In LaTeX, writing a comment is easy: just put a `%` sign before the text that needs to be commented out. In the code editor, the commented out text will be rendered in blue; in the compiled PDF, such commented text will not show up. If you want to 'uncomment' a string of commented code, you just need to delete the `%` sign that precedes the relevant code. For example, if you want to visualise the sample essay in our template, you could change the line:  
+In LaTeX (as in most coding languages) it is possible to write comments in the code -- strings of code that will be ignored by the processor. This is generally used to improve the readability of your code, to provide better documentation, or to anticipate future needs. In LaTeX, writing a comment is easy: just put a `%` sign before the text that needs to be commented out. In the code editor, the commented out text will be rendered in blue; in the compiled PDF, such commented text will not show up. 
+
+If you want to 'uncomment' a string of commented code, you just need to delete the `%` sign that precedes the relevant code. For example, if you want to visualise the sample essay in our template, you could change the line:  
 
 ```
 % \include{essays/martinez}     % uncomment to visualize the sample essay
@@ -52,4 +54,3 @@ In LaTeX (as in most coding languages) it is possible to write comments in the c
 ```
 
 This will uncomment the `\include{}` command, but still leave the string `uncomment to visualize the sample essay` in a comment (as it is preceded by another `%`). If you would also delete the second `%` in that line, the words `uncomment to visualise the sample essay` will show up in your PDF (specifically: in between the template essay `my-essay.tex` and the title page for the review section).
-
