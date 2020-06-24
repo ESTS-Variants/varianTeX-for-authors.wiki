@@ -16,7 +16,7 @@ Please fill out the complete information on the reviewed work in the `\contribut
 
 ```
 \contribution{
-Elena Pierazzo, \emph{Digital scholarly editing: Theories, models and methods}
+Elena Pierazzo, \emph{Digital Scholarly Editing: Theories, Models and Methods}
 }
 
 ```
