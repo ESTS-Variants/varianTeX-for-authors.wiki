@@ -1,4 +1,4 @@
-** If you need a refresher on how LaTeX works, [have a look at our FAQ](https://github.com/WoutDLN/variantx-for-authors/wiki/FAQ) **
+**If you need a refresher on how LaTeX works,** [have a look at our FAQ](https://github.com/WoutDLN/variantx-for-authors/wiki/FAQ).
 
 
 ## The 'Paper' and 'Review' environments
