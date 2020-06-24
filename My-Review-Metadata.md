@@ -6,7 +6,7 @@ Please put your name inside the `contributor{}` command. For example:
 
 ```
 \contributor{
-Wout Dillen
+Elli Bleeker
 }
 ```
 
