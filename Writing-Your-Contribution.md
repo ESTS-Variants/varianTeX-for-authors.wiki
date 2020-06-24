@@ -37,6 +37,8 @@ Just make sure that you don't remove the relevant `\end{}` command at the end of
 
 ## Writing the content of your contribution
 
-Inside the `\begin{}` and `\end{}` commands, you can just start writing (or copy-pasting) your content as you normally would, using LaTeX commands for layouting (e.g. `\emph{}` for emphasis in italics). If you do not have any experience with writing LaTeX, Overleaf provides very [accessible and extensive general user documentation]((https://overleaf.com/learn)) including a [Learn LaTeX in 30 minutes](https://overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)-guide. 
+Inside the `\begin{}` and `\end{}` commands, you can just start writing (or copy-pasting) your content as you normally would, using LaTeX commands for layouting (e.g. `\emph{}` for emphasis in italics). 
 
-**This document will be updated to include more use cases on how the journal deals with specific issues (e.g. citation, tables, figures, etc.) in the future.**
+**If you do not have any experience with writing LaTeX,** Overleaf provides very [accessible and extensive general user documentation]((https://overleaf.com/learn)) including a [Learn LaTeX in 30 minutes](https://overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)-guide. 
+
+**If you want to know how to convert Word files into LaTeX** using the command line tool [pandoc](https://pandoc.org), or you would like to know **how we deal with specific textual phenomena** (such as tables, figures, etc.), more information is currently in development on [the Wiki page of our more general VariantX editorial template](https://github.com/WoutDLN/variantx/wiki). 
