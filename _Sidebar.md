@@ -4,5 +4,5 @@
 4. [my-essay Metadata](https://github.com/WoutDLN/variantx-for-authors/wiki/My-Essay-Metadata)
 5. [my-review Metadata](https://github.com/WoutDLN/variantx-for-authors/wiki/My-Review-Metadata)
 6. [Writing Your Contribution](https://github.com/WoutDLN/variantx-for-authors/wiki/Writing-Your-Contribution)
-7. [Citations](https://github.com/WoutDLN/variantx-for-authors/wiki/Citations)
+7. [Formatting Your Citations](https://github.com/WoutDLN/variantx-for-authors/wiki/Formatting-Your-Citations)
 8. [FAQ](https://github.com/WoutDLN/variantx-for-authors/wiki/FAQ)
