@@ -1,0 +1,1 @@
+VariantX-For-Authors is a LaTeX template designed for textual scholars who want to contribute to [Variants](https://journals.openedition.org/variants/), the journal of the [European Society for Textual Scholarship](https://textualscholarship.eu).
